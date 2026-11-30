@@ -27,4 +27,4 @@ Git & GitHub: Version control, collaborative development, and managing repositor
 VS Code: Customizing the editor for efficient development.
 npm/yarn: Managing project dependencies and scripts.
 🌐 Connect with Me
-Feel free to reach out at muhdgazzali01@gmail.com or +234 706 649 2821.
+Feel free to reach out at muhdgazzali01@gmail.com.
